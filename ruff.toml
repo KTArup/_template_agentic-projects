@@ -1,0 +1,6 @@
+# Real errors only. No reformatting: it would make old branches hard to merge.
+[lint]
+select = ["E9", "F"]
+[lint.per-file-ignores]
+# Rhino scripts and one-off project builders stay as they were run.
+"projects/**" = ["F401", "F402", "F841"]

@@ -1,0 +1,24 @@
+# One line-ending rule for every clone.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.xlsx binary
+*.gwb binary
+*.3dm binary
+*.3dmbak binary
+*.dwg binary
+*.ifc binary
+*.zip binary
+*.webp binary
+*.gz binary
+
+# Manifest hashes cover the captured bytes, including line endings.
+projects/*/evidence/** -text
+projects/*/manifest.json -text
+
+# Two branches that both add lines keep both.
+CHANGELOG.md merge=union

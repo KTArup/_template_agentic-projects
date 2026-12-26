@@ -1,0 +1,6 @@
+# Copy to paths.local.yaml (gitignored). Relative paths start at this project folder.
+models: null         # folder with the project's GSA and Rhino models
+project_drive: null  # project share root (drawings, IFC, client PDFs)
+history: null        # read-only snapshot, e.g. ../../../_project-data/<code>/data
+intermediate: data/intermediate
+outputs: data/outputs  # local builds only, not an issued handover

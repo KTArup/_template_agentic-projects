@@ -1,0 +1,13 @@
+# Only what never helps on another machine. Any data or output the owner judges needed may be committed
+# (README, Rules); GitHub refuses a single file over 100 MB.
+# This machine's paths.
+paths.local.yaml
+# Secrets.
+.env
+.env.*
+# Environments and caches.
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
