@@ -1,6 +1,6 @@
-# agentic-projects template
+# KT-agentic-projects template
 
-An empty, ready-to-use layout for a private **agentic-projects** repo: one folder per engineering
+An empty, ready-to-use layout for a private **KT-agentic-projects** repo: one folder per engineering
 project with its facts, evidence, decisions, project-only scripts, workflows, connection pages and
 case studies, read by agents (Claude Code, Copilot) next to the tool repos. This template holds no
 project data.
@@ -9,7 +9,7 @@ Use it with **Use this template** on GitHub (or copy it) and make the new repo *
 meant to carry project data, models and outputs between your own machines.
 
 ```text
-agentic-projects/
+KT-agentic-projects/
 ├─ AGENTS.md                 # the one rules file (CLAUDE.md and Copilot point to it)
 ├─ skills/project-context/   # load one project's facts and files
 ├─ projects/

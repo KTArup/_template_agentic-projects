@@ -1,10 +1,10 @@
 # What this repo provides to the others and uses from them.
-name: agentic-projects
+name: KT-agentic-projects
 version: 1.0.0
 summary: Private project facts, evidence, decisions and project-only scripts.
 provides:
   project-knowledge: {version: 1.0.0, path: projects}
   project-context: {version: 1.0.0, path: skills/project-context}
 uses:
-  agentic-html/page-tools: ">=1.0,<2"
+  KT-agentic-html-toolkit/page-tools: ">=1.0,<2"
 check: python scripts/check.py

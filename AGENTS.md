@@ -1,4 +1,4 @@
-# Agent instructions: agentic-projects
+# Agent instructions: KT-agentic-projects
 
 This is the one rules file for this repo. Claude Code reads it through `CLAUDE.md`; Copilot reads it
 directly and through `.github/copilot-instructions.md`.
@@ -22,6 +22,6 @@ directly and through `.github/copilot-instructions.md`.
 - Every HTML output has a JSON twin of the same name. Write the HTML first, then extract the JSON
   from the written file's embedded data, never build it separately, so both come from one source.
 - Commit the JSON; rebuild the HTML from it when a view is needed, and the round trip must give the
-  same HTML. GSA model pages: `model-json` and `model-page` (agentic-gsa10.2-toolkit). Other pages:
-  `html-json` and `json-html` (agentic-html). Where a page cannot be rebuilt exactly yet, commit the
+  same HTML. GSA model pages: `model-json` and `model-page` (KT-agentic-gsa-toolkit). Other pages:
+  `html-json` and `json-html` (KT-agentic-html-toolkit). Where a page cannot be rebuilt exactly yet, commit the
   HTML too and say why.

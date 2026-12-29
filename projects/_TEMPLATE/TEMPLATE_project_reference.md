@@ -14,7 +14,7 @@ and page for each rule. Keep **Verified** (read on the drawing or measured in th
 - Load-transfer intent, code, grades, fabrication/erection constraints: `<known facts and sources>`.
 - Missing information: `<unknown values; do not invent them>`.
 
-For a proposal, follow `../agentic-gsa10.2-toolkit/docs/connection-proposals.md`. Preserve prior
+For a proposal, follow `../KT-agentic-gsa-toolkit/docs/connection-proposals.md`. Preserve prior
 proposal/review revisions when new references arrive.
 
 ## Proposal candidates and applicability (when details are missing)

@@ -1,7 +1,7 @@
 # Buckling case study template
 
 One page per real project, built from the textbook "Buckling modes and effective length"
-(agentic-html `pages/`). The textbook holds the theory and stays free of
+(KT-agentic-html-toolkit `pages/`). The textbook holds the theory and stays free of
 project numbers; each case study holds only the project's numbers and points back to the textbook.
 
 ## Fixed section order
