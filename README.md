@@ -30,6 +30,12 @@ KT-agentic-projects/
 └─ scripts/check.py          # every check, the same locally and on GitHub
 ```
 
+## Tools
+
+The agents read this repo next to the tool repos. Shared skills and agent tools (`askill`, `amem`, `arepo`, the
+`agentic-skills` MCP server) and the HTML theme come from `KT-agentic-html-toolkit`, set up once per machine by
+its README; no separate skill repo is needed.
+
 ## Rules
 
 - Any data or output you judge needed may be committed; `.gitignore` keeps out only machine paths
