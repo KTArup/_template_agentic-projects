@@ -2,7 +2,7 @@
 
 > Scope: the public starter for a new project repo; no project data here.
 > Other work has its own repo: see the map in `../KT-agentic-projects/workspace/AGENTS.md`.
-> HTML: build every page with `../KT-agentic-html-toolkit` (`html-compose` or `html-build`; header by its `core/ui-kit/apps/brand.py`); always use its root theme; no own theme CSS, colours, fonts, icons or header.
+> HTML: start every new page with `html-new` from `../KT-agentic-html-toolkit` (app or doc page), then `html-compose` or `html-build`; code that writes pages fills templates built by html-build; always use its root theme; no own theme CSS, colours, fonts, icons or header.
 
 This is the one rules file for this repo. Claude Code reads it through `CLAUDE.md`; Copilot reads it
 directly and through `.github/copilot-instructions.md`.
