@@ -1,5 +1,8 @@
 # Agent instructions: KT-agentic-projects
 
+> Scope: the public starter for a new project repo; no project data here.
+> Other work goes elsewhere: GSA `../KT-agentic-gsa-toolkit`, IDEA `../KT-agentic-ideastatica-toolkit`, HTML look `../KT-agentic-html-toolkit`, project data `../KT-agentic-projects`; full map in `KT-agentic-projects/workspace/AGENTS.md`.
+
 This is the one rules file for this repo. Claude Code reads it through `CLAUDE.md`; Copilot reads it
 directly and through `.github/copilot-instructions.md`.
 
