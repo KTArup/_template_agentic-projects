@@ -3,6 +3,7 @@
 > Scope: the public starter for a new project repo; no project data here.
 > Other work has its own repo: see the map in `../KT-agentic-projects/workspace/AGENTS.md`.
 > HTML: start every new page with `html-new` from `../KT-agentic-html-toolkit` (app or doc page), then `html-compose` or `html-build`; code that writes pages fills templates built by html-build; always use its root theme; no own theme CSS, colours, fonts, icons or header.
+> Reading files: for PDF, Word, Excel/CSV or DXF use `doc-read <file>` (from `../KT-agentic-html-toolkit`); export DWG to DXF or PDF first.
 
 This is the one rules file for this repo. Claude Code reads it through `CLAUDE.md`; Copilot reads it
 directly and through `.github/copilot-instructions.md`.
