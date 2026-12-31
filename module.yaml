@@ -1,6 +1,7 @@
 # What this repo provides to the others and uses from them.
 name: KT-agentic-projects
 version: 1.0.0
+owner: Kiet Tran
 summary: Private project facts, evidence, decisions and project-only scripts.
 provides:
   project-knowledge: {version: 1.0.0, path: projects}
