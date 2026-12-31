@@ -30,3 +30,8 @@ directly and through `.github/copilot-instructions.md`.
   same HTML. GSA model pages: `model-json` and `model-page` (KT-agentic-gsa-toolkit). Other pages:
   `html-json` and `json-html` (KT-agentic-html-toolkit). Where a page cannot be rebuilt exactly yet, commit the
   HTML too and say why.
+
+## Branches
+
+- Work only on your own agent branch (`claude`, `codex`, `gemini`), never on `main`; merge `origin/main` into it
+  before starting. It goes into `main` only after Kiet says OK (31 Dec 2026).
