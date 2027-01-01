@@ -33,5 +33,5 @@ directly and through `.github/copilot-instructions.md`.
 
 ## Branches
 
-- Work only on your own agent branch (`claude`, `codex`, `gemini`), never on `main`; merge `origin/main` into it
+- Work only on your own agent branch (`claude`, `codex`, `gemini`, `ghcp` for GitHub Copilot), never on `main`; merge `origin/main` into it
   before starting. It goes into `main` only after Kiet says OK (31 Dec 2026).

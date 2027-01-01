@@ -2,7 +2,7 @@ name: tests
 on:
   pull_request:
   push:
-    branches: [main, claude, codex, gemini]
+    branches: [main, claude, codex, gemini, ghcp]
   workflow_dispatch:
 permissions: {contents: read}
 concurrency:
