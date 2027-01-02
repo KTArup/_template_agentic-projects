@@ -7,6 +7,9 @@
 
 This is the one rules file for this repo. Claude Code reads it through `CLAUDE.md`; Copilot reads it
 directly and through `.github/copilot-instructions.md`.
+It is a short index: core rules here, full rules in `docs/agent-rules.md`, procedures in skills.
+Read the linked section before working in that area. Keep this file short (the check fails over
+8,000 characters; aim for about 5,000); add new detail to `docs/agent-rules.md` or a skill, not here.
 
 ## This repo
 
@@ -22,16 +25,14 @@ directly and through `.github/copilot-instructions.md`.
 - Keep facts separate from assumptions; engineering values and decisions need the engineer's approval.
 - Run `python scripts/check.py` before finishing.
 
-## HTML and JSON
+## Core rules
 
-- Every HTML output has a JSON twin of the same name. Write the HTML first, then extract the JSON
-  from the written file's embedded data, never build it separately, so both come from one source.
-- Commit the JSON; rebuild the HTML from it when a view is needed, and the round trip must give the
-  same HTML. GSA model pages: `model-json` and `model-page` (KT-agentic-gsa-toolkit). Other pages:
-  `html-json` and `json-html` (KT-agentic-html-toolkit). Where a page cannot be rebuilt exactly yet, commit the
-  HTML too and say why.
+Full text and the rest of each area: `docs/agent-rules.md` (section name in parentheses).
+
+- Every HTML output has a JSON twin extracted from the written HTML; commit the JSON. (HTML and JSON)
 
 ## Branches
 
-- Work only on your own agent branch (`claude`, `codex`, `gemini`, `ghcp` for GitHub Copilot), never on `main`; merge `origin/main` into it
-  before starting. It goes into `main` only after Kiet says OK (31 Dec 2026).
+- Work only on your own agent branch (`claude`, `codex`, `gemini`, `ghcp` for GitHub Copilot), never on `main`; before starting and again
+  before pushing, `git fetch` and `git merge origin/main` on it (pulling `main` alone is not
+  enough); on a conflict, stop and tell Kiet (2 Jan 2027). It goes into `main` only after Kiet says OK (31 Dec 2026).
