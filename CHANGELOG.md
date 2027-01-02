@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Branch rule: every agent brings the latest `main` into its own branch before starting work and
+  again before pushing (`git fetch`, then `git merge origin/main` on its branch; pulling `main`
+  alone is not enough) and stops to tell Kiet on a merge conflict (Kiet, 2 Jan 2027). Added to
+  `AGENTS.md` and `.github/copilot-instructions.md`; no GitHub automation.
 - Branch rule: GitHub Copilot gets its own branch, `ghcp` (Kiet, 2 Jan 2027), now listed in
   `AGENTS.md`, `CONTRIBUTING.md`, `.github/copilot-instructions.md` and the checks workflow. Not
   `copilot`: Copilot's coding agent on GitHub makes `copilot/...` branches, and Git cannot hold a
